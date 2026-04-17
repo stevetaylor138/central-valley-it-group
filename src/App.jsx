@@ -175,11 +175,19 @@ export default function App() {
               <div className="contact-items">
                 <div className="contact-item">
                   <span>Email</span>
-                  <strong>info@centralvalleyitgroup.com</strong>
+                  <strong>
+  <a href="mailto:info@centralvalleyitgroup.com">
+    info@centralvalleyitgroup.com
+  </a>
+</strong>
                 </div>
                 <div className="contact-item">
                   <span>Support</span>
-                  <strong>support@centralvalleyitgroup.com</strong>
+                  <strong>
+  <a href="mailto:support@centralvalleyitgroup.com">
+    support@centralvalleyitgroup.com
+  </a>
+</strong>
                 </div>
                 <a className="button contact-button" href="mailto:info@centralvalleyitgroup.com">
                   Contact Us

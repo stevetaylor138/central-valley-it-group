@@ -300,7 +300,14 @@ p {
   background: white;
   color: #0f172a;
 }
+.contact-item a {
+  color: white;
+  text-decoration: none;
+}
 
+.contact-item a:hover {
+  text-decoration: underline;
+}
 .footer {
   background: white;
   border-top: 1px solid #e2e8f0;
