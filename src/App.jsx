@@ -128,16 +128,11 @@ export default function App() {
             <div>
               <h2>About</h2>
               <p>
-                Central Valley IT Group is led by Steve Taylor, an experienced IT
-                professional with over 15 years supporting technology environments.
-                The focus is simple: provide reliable, responsive IT support that
-                businesses can depend on.
-              </p>
-              <p>
-                From Google Workspace and Microsoft 365 to networks, devices, and
-                security, we handle the technical side so you can focus on running
-                your business.
-              </p>
+  Central Valley IT Group delivers reliable, responsive IT support for small businesses across the Central Valley. We help organizations simplify their technology, improve security, and reduce downtime — all without the cost of a full in-house IT team.
+</p>
+<p>
+  From Google Workspace and Microsoft 365 to networks, devices, and security, we manage your technology so you can stay focused on running and growing your business.
+</p>
             </div>
 
             <div className="stats-grid">
